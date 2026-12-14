@@ -1,0 +1,57 @@
+"area: landing":
+  - changed-files:
+      - any-glob-to-any-file:
+          - "app/**"
+          - "src/components/**"
+          - "src/theme/**"
+
+"area: waitlist":
+  - changed-files:
+      - any-glob-to-any-file:
+          - "functions/**"
+          - "firestore.rules"
+          - "firebase.json"
+          - "public/email/**"
+
+"area: seo":
+  - changed-files:
+      - any-glob-to-any-file:
+          - "app/**/layout.tsx"
+          - "app/**/sitemap*"
+          - "app/**/robots*"
+          - "public/robots.txt"
+          - "public/sitemap.xml"
+
+i18n:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "src/i18n/**"
+          - "src/content/**"
+          - "app/tr/**"
+          - "**/*.TR.md"
+
+documentation:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "**/*.md"
+          - "assets/**"
+
+ci:
+  - changed-files:
+      - any-glob-to-any-file:
+          - ".github/**"
+
+dependencies:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "**/package.json"
+          - "**/package-lock.json"
+
+javascript:
+  - changed-files:
+      - any-glob-to-any-file:
+          - "**/*.ts"
+          - "**/*.tsx"
+          - "**/*.js"
+          - "**/*.jsx"
+          - "**/*.mjs"
